@@ -13,9 +13,9 @@ export default function ButtonAppBar() {
       <AppBar position="static" sx={{ maxWidth: '100%', height:'57px'}}>
         <Toolbar sx={{ backgroundColor: '#1E3F20'}}>
           <Typography sx={{fontFamily:'cursive, Roboto, sans-serif', fontSize:{xs: '1.5rem', sm: '2rem', md: '2.5rem'}, fontWeight:'bold', color:'#F4F1DE'}}>
-            Ge
+            Ge<span style={{fontSize:'30px'}}>🌏</span>
           </Typography>
-          <Box component="img" src='src/assets/globe.svg' alt='text' sx={{width: { xs: 30, sm: 35, md: 45 }, height: { xs: 30, sm: 35, md: 45 }}}></Box>
+          {/* <Box component="img" src='src/assets/globe.svg' alt='text' sx={{width: { xs: 30, sm: 35, md: 45 }, height: { xs: 30, sm: 35, md: 45 }}}></Box> */}
           <Typography sx={{fontFamily:'cursive, Roboto, sans-serif', fontSize:{xs: '1.5rem', sm: '2rem', md: '2.5rem'}, fontWeight:'bold', color:'#F4F1DE'}}>
             Genius
           </Typography>
