@@ -42,7 +42,7 @@ const SearchBox = () => {
         // setSuggestions(JSON.parse(localStorage.getItem("recents")));
         // console.log(suggestions);
 
-        setRecents(JSON.parse(localStorage.getItem("recents")));
+        setRecents(JSON.parse(localStorage.getItem("recents"))||[]);
 
         const handler = setTimeout(async () => {
             if (query.trim().length >= 3) {
